@@ -3,13 +3,20 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="Settings.css">
     <title>Asetukset</title>
 </head>
 <body>
     <span>Noppien määrä:</span>
-    <input type="number" id="Dice" min="1" max="2" value="1"><br>
+    <img id="dice" src="Dice_1.png" onclick="Toggle_Dices()">
     <span>Pelaajia:</span>
-    <input type="number" id="Players" min="2" value="1">
-    
+    <input type="number" id="Players" min="2" value="2" oninput="Create_Players()">
+    <span>Nimet:</span>
+    <div id="Name_list">
+        <input type="text" class="Name" value="Pelaaja 1"><br>
+        <input type="text" class="Name" value="Pelaaja 2"><br>
+    </div>
+<img src="Play.png" onclick="Start_Game()">
 </body>
+<script src="Settings.js"></script>
 </html>

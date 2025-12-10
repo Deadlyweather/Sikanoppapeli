@@ -1,0 +1,80 @@
+* {
+    user-select: none;
+}
+
+img[onclick] {
+    cursor: pointer;
+}
+img {
+    width: 100px;
+    height: 100px;
+}
+
+#Dice {
+    width: 300px;
+    height: 300px;
+}
+.Keskittäjä {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+}
+#Secondary_Dice {
+    position: absolute;
+    top: 55%;
+    left: 65%;
+    transform: translate(-50%, -50%);
+    width: 150px;
+    height: 150px;
+}
+
+#Pass {
+    position: absolute;
+    left: 100%;
+    top: 0%;
+    transform: translate(-100%, 0%);
+    width: 150px;
+    height: 150px;
+}
+
+#Settings {
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+#Rules {
+    position: absolute;
+    top: 10%;
+    left: 0;
+    transform: translate(-0%, 100%);
+}
+
+#Stats {
+    position: absolute;
+    top: 30%;
+    left: 60%;
+}
+
+#Rule_Book {
+    position: absolute;
+    top: 50%;
+    left: 20%;
+    background: grey;
+    box-shadow: black 0px 0px 10px, inset black 0px 0px 10px;
+    padding: 20px;
+}
+
+#Voittaja {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    font-size: 7.5vh;
+}
+#Lopeta {
+    position: absolute;
+    top: 0;
+    left: 10%
+}

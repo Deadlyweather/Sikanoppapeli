@@ -3,9 +3,35 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <link rel="stylesheet" href="Peli.css">
+    <title>Sikanoppapeli</title>
 </head>
 <body>
+    <img id="Settings" src="Settings.png" onclick="Open_Settings()">
+    <img id="Rules" src="Säännöt.png" onclick="Open_Rules()">
+    <div id="Stats">
+        <span id="Johtava_Pelaaja"></span><br>
+        <span id="Pelaaja"></span><br>
+        <span id="Pisteet">(0)</span><br>
+        <span id="Combo">0/3</span>
+    </div>
+    <div class="Keskittäjä">
+        <img id="Dice" src="Dice.png" onclick="Roll_Dice()"><br>
+        <span id="Ilmoitus"></span>
+    </div>
+    <img id="Secondary_Dice" src="Dice.png" hidden>
+    <img id="Pass" src="Pass.png" onclick="Seuraava_Vuoro()">
+    <div id="Rule_Book" hidden>
+        <span>yksi ykkönen lopettaa vuoron ja pisteesi nollautuu</span><br>
+        <span>Kolme paria lopettaa vuoron ja pisteesi nollautuu</span><br>
+        <span>Parit antavat 2X pisteitä</span><br>
+        <span>kaksi ykköstä antaa 25 pistettä</span><br>
+        <span>Voit pitää pisteesi painamalla mustaa nuolta lopettaaksesi vuorosi</span><br>
+        <span>Suurin pisteiden määrä voittaa</span>
+    </div>
+    <div id="Voittaja"></div>
+    <img id="Lopeta" src="End.png" onclick="Lopeta_Peli()" hidden>
     
 </body>
+<script src="Peli.js"></script>
 </html>

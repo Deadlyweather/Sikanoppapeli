@@ -1,0 +1,8 @@
+* {
+    user-select: none;
+}
+
+img[onclick] {
+    cursor: pointer;
+}
+
